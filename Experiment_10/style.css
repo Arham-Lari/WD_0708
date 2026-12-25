@@ -63,11 +63,30 @@
     display: none;
 }
 
+.mobile-menu-iteams{
+    display: none;
+    position: relative;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    background-color: black;
+}
+
+.mobile-menu-iteams .option{
+    text-decoration:none ;
+    border-bottom: 1px solid gray;
+    color: white;
+    margin: 5px;
+    font-size: 20px;
+}
+
+.nav-head:has(.mobile-menu:hover) + .mobile-menu-iteams, .mobile-menu-iteams:hover{
+ 
+    display: flex;
+}
 
 @media (width <= 600px){
-    .user-items{
-        display: none;
-    } 
 
     .menu-items{
         display: none;
