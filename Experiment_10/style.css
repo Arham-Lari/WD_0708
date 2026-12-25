@@ -34,3 +34,47 @@
     color: white;
     font-size: 19px;
 }
+
+.user-items{
+    height: 100%;
+    padding: 8px;
+    font-size: 20px;
+    margin: 5px;
+}
+
+.cart-icon{
+    fill: white;
+    height: 20px;
+    width: 20px;
+}
+
+.cart-menu{
+    display: inline-flex;
+    padding: 2px;
+    margin: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+.mobile-menu{
+    width: 40px;
+    fill: white;
+    height: 40px;
+    display: none;
+}
+
+
+@media (width <= 600px){
+    .user-items{
+        display: none;
+    } 
+
+    .menu-items{
+        display: none;
+    }
+
+    .mobile-menu{
+        display: flex;
+    }
+
+}
