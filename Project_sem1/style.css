@@ -144,3 +144,20 @@ nav{
     font-weight: 700;
     color: #3e4152;
 }
+
+.shop-iteams .iteam{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    padding: 8px;
+    overflow: hidden;
+}
+
+.shop-iteams .iteam img{
+    width: 10em;
+    margin: 10px;
+    height: auto; 
+}
+
+.shop-iteams .iteam img:hover{
+    cursor: pointer;
+}
