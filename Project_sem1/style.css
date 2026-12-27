@@ -121,4 +121,16 @@ nav{
     }
 }
 
+.ad-banner{
+    margin-top: 10px;
+}
 
+.ad-banner:hover{
+    cursor: pointer;
+}
+
+.ad-banner img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
