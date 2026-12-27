@@ -15,13 +15,33 @@ nav{
 }
 
 .nav-option .options{
+    display: inline-block;
+    position: relative;
     text-decoration: none;
     color: #282c3f;
     margin: 10px;
+    padding-bottom: 8px;
 }
 
+
+.options::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 4px;
+    border-radius: 5px;
+    background-color: #ff3f6c;
+    left: 0;
+    bottom: 0;
+    transition: width 0.3s ease;
+}
+
+.options:hover::after {
+    width: 100%;
+}
 .search{
-    border: 1px solid black;
+    background-color: #F5F5F6;
+    border-radius: 5px;
     width: 30%;
     height: 100%;
     padding: 0;
@@ -43,6 +63,8 @@ nav{
 
 .search-input{
     width: 100%;
+    color: #696E79;
+    background-color:#F5F5F6;
     font-size: 1rem;
     border: none;
 }
