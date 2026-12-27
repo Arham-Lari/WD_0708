@@ -46,3 +46,22 @@ nav{
     font-size: 1rem;
     border: none;
 }
+
+.login_info{
+    margin: 5px;
+    display: flex;
+    flex-direction: row;
+}
+
+.nav-last-part{
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.nav-login-logo{
+    height: 20px;
+}
+
+
