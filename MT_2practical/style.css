@@ -1,4 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 .title{
     text-align: center;
     color: rebeccapurple;
+}
+
+.main-box{
+    width: 60vw;
+    padding: 8px;
+}
+
+.entry{
+    width: 100%;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-field{
+   font-weight: 700;
+    font-size: 20px;
+   margin: 10px;
+}
+
+.entry input{
+    border: none;
+    border-bottom: 1px solid gray;
+    outline: none;
+}
+
+.Gender{
+    margin: 8px;
+}
+
+.Gender label{
+    font-size: 20px;
 }
